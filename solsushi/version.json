@@ -1,12 +1,17 @@
 {
     "latest":  {
-                   "versionName":  "1.0.0",
-                   "versionCode":  10000,
-                   "apkUrl":  "https://github.com/RaphaelCarlDG/pos-releases/releases/download/v1.0.0/pos-solsushi-1.0.0.apk",
-                   "sha256":  "cc6408758403015912aff3ace8e2f625528526e9f2a2dc55ebea3701a2b5ba30",
+                   "versionName":  "1.1.0",
+                   "versionCode":  10100,
+                   "apkUrl":  "https://github.com/RaphaelCarlDG/pos-releases/releases/download/v1.1.0/pos-solsushi-1.1.0.apk",
+                   "sha256":  "8bbd619ce6e4c95216dbe405501980341c406e1713039794fdfe00954942f3e2",
                    "minSupportedVersionCode":  0,
                    "notes":  [
-                                 "First release of the point of sale app"
+                                 "Trays: pick the flavors and how many pcs of each. Mixed trays and boats start with their usual mix.",
+                                 "Special rolls add their extra charge, up to 16 pcs per tray.",
+                                 "Menu has Items, Categories and Options tabs. Pick rules are set on each item.",
+                                 "Stock is its own list: each flavor is counted once for every item that uses it.",
+                                 "Settings › Printer: switch off automatic shift summary, void and refund slips.",
+                                 "The built-in menu is updated with the new items and prices."
                              ]
                }
 }
